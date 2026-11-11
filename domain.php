@@ -7,7 +7,7 @@ domain::add('action', __DIR__, domain::SkipList, new domain([
 		'local-base' => 'http://localhost/h/2/action/%subfol%/',
 		'live-base' => 'https://%subfol%.action.amadeusweb.in/',
 	],
-	['%folder%www', '%folder%tn/www'],//, '%folder%tn/1/chennai'],
+	['%folder%www', '%folder%tn/www', '%folder%tn/1/chennai'],
 	[
 		'states',
 	],
