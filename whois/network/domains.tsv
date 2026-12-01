@@ -6,8 +6,7 @@
 ||Keywords: ActionParty Domains
 #at	from
 
-h/2/action/tn/www	https://github.com/actionparty-tn/www.git
-
-h/2/action/www	https://github.com/actionparty-in/www.git
+networks/action/tn/www	https://github.com/actionparty-tn/www.git
+networks/action/www	https://github.com/actionparty-in/www.git
 
 amadeusweb/www	https://github.com/amadeusweb-sites/www.git
